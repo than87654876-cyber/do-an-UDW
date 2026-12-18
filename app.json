@@ -28,11 +28,24 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#208AEF",
+          "backgroundColor": "#0F172A",
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 76
         }
-      ]
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "PARKINGO cần quyền vị trí để tìm bãi đỗ xe gần bạn."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "PARKINGO cần quyền camera để nhân viên quét mã QR check-in."
+        }
+      ],
+      "expo-status-bar"
     ],
     "experiments": {
       "typedRoutes": true,

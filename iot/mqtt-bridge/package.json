@@ -1,0 +1,14 @@
+{
+  "name": "parkingo-iot-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "PARKINGO MQTT-to-REST bridge and ESP32 sensor simulator",
+  "scripts": {
+    "bridge": "node bridge.mjs",
+    "simulate": "node simulate-sensors.mjs"
+  },
+  "dependencies": {
+    "mqtt": "^5.10.3"
+  }
+}
